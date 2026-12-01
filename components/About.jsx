@@ -25,11 +25,16 @@ export default function About() {
         <span className="about-inline-services__label">Experience</span>
       </div>
       <div className="about-inline-services__grid">
-        {profile.experience.map(([t, when, d]) => (
+        {profile.experience.map(([t, when, d, cert]) => (
           <div key={t} className="about-inline-services__item">
             <h4>{t}</h4>
             <p style={{ opacity: 0.6 }}>{when}</p>
             <p>{d}</p>
+            {cert && (
+              <a href={cert} target="_blank" rel="noreferrer" className="about-cert-link">
+                Certificate ↗
+              </a>
+            )}
           </div>
         ))}
       </div>
@@ -57,10 +62,32 @@ export default function About() {
             <span className="about-inline-services__label">Certifications</span>
           </div>
           <div className="about-inline-services__grid">
-            {profile.certifications.map(([cert, issuer]) => (
+            {profile.certifications.map(([cert, issuer, url]) => (
               <div key={cert} className="about-inline-services__item">
                 <h4>{cert}</h4>
                 <p style={{ opacity: 0.7 }}>{issuer}</p>
+                {url && (
+                  <a href={url} target="_blank" rel="noreferrer" className="about-cert-link">
+                    Certificate ↗
+                  </a>
+                )}
+              </div>
+            ))}
+          </div>
+        </>
+      )}
+
+      {profile.leadership && (
+        <>
+          <div className="about-inline-services__head" style={{ marginTop: "4vw" }}>
+            <span className="about-inline-services__label">Leadership &amp; Extra-Curricular</span>
+          </div>
+          <div className="about-inline-services__grid">
+            {profile.leadership.map(([role, org, d]) => (
+              <div key={role} className="about-inline-services__item">
+                <h4>{role}</h4>
+                <p style={{ opacity: 0.6 }}>{org}</p>
+                <p>{d}</p>
               </div>
             ))}
           </div>

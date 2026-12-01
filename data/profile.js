@@ -23,17 +23,23 @@ export const profile = {
   ],
   experience: [
     ["Full Stack Developer — Xevotech Private Limited", "Jul 2026 – Present", "Develop backend logic in Java with Spring Boot, build & integrate React front-ends, write SQL queries with JDBC, integrate payment gateways (Razorpay), debug and optimize code with Git, GitHub, Maven, and Postman."],
-    ["Full Stack Developer Intern — Tavasya Contracts Private Limited", "Jun 2026 – Jul 2026", "Developed and maintained backend modules in Java using OOP principles, worked with SQL databases through JDBC, and tested/debugged code across applications."],
+    ["Full Stack Developer Intern — Tavasya Contracts Private Limited", "Jun 2026 – Jul 2026", "Developed and maintained backend modules in Java using OOP principles, worked with SQL databases through JDBC, and tested/debugged code across applications.", "https://drive.google.com/file/d/1q9YK92PL9MxBno1ZkDQLlI-FxZmb6rgN/view?usp=sharing"],
   ],
   education: [
-    ["BE in Computer Science (Cyber Security)", "Chaitanya Bharathi Institute of Technology", "2025 – 2028"],
-    ["Diploma in Computer Science", "Government Polytechnic, Siddipet", "2022 – 2025"],
+    ["BE in Computer Science (Cyber Security)", "Chaitanya Bharathi Institute of Technology", "2025 – 2028 · CGPA: 8.3 / 10"],
+    ["Diploma in Computer Science", "Government Polytechnic, Siddipet", "2022 – 2025 · CGPA: 9.4 / 10"],
   ],
   certifications: [
-    ["Ethical Hacker", "Cisco Networking Academy"],
-    ["Oracle Cloud Infrastructure 2025 Certified Foundations Associate", "Oracle"],
-    ["MongoDB Java Developer Path", "MongoDB University"],
-    ["Cyber Job Simulation", "Deloitte Australia (Forage)"],
+    ["Ethical Hacker", "Cisco Networking Academy", "https://drive.google.com/file/d/1kYP7QSwp7Z5wWt18kp7QQj6JyDSgPCzL/view?usp=sharing"],
+    ["Oracle Cloud Infrastructure 2025 Certified Foundations Associate", "Oracle", "https://drive.google.com/file/d/1mjgl-8dyaJtKhamY2a8YOIlV4R0vPUi9/view?usp=sharing"],
+    ["MongoDB Java Developer Path", "MongoDB University", "https://drive.google.com/file/d/1bof7jN1xI8v3cSdutC8BbhC689H0cKZa/view?usp=sharing"],
+    ["Cyber Job Simulation", "Deloitte Australia (Forage)", "https://drive.google.com/file/d/1Ycpv2WSJkfYEh5106W8zL808QISALHJx/view?usp=sharing"],
+  ],
+  leadership: [
+    ["Capture The Flag (CTF)", "DDC at CBIT", "Participated in a CTF competition conducted by DDC at CBIT, solving hands-on security challenges."],
+    ["Technical Head", "neXiot Technical Club, CBIT", "Lead the club’s technical activities and events."],
+    ["National Service Coordinator", "NSS", "Coordinated awareness campaigns, community service, and blood donation drives."],
+    ["Chaitanya Spandana (CS Club)", "CBIT", "Participated in community service initiatives supporting underprivileged communities."],
   ],
   projects: [
     { name: "plant sphere", role: "Spring Boot · React · PostgreSQL · Docker", kind: "E-Commerce", href: "https://plantsphere.vercel.app/",
