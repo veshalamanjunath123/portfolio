@@ -10,6 +10,7 @@ export const profile = {
   telegram: "https://t.me/ManjunathVeshala",
   linkedin: "https://www.linkedin.com/in/manjunath03",
   github: "https://github.com/veshalamanjunath123",
+  leetcode: "https://leetcode.com/u/manjunath_veshala/",
   resume: "/Manjunath_Veshala_Resume.pdf",
   location: "Hyderabad, Telangana, India",
   summary: "Full Stack Developer with hands-on experience building Java backends with Spring Boot and JDBC/SQL, paired with React front-ends, including payment gateway integration and real-world deployment. Background in cybersecurity and network security analysis, with additional experience in Python, C, and C++. Seeking a full-stack developer, Java backend, or software engineering role.",
@@ -36,6 +37,7 @@ export const profile = {
     ["Cyber Job Simulation", "Deloitte Australia (Forage)", "https://drive.google.com/file/d/1Ycpv2WSJkfYEh5106W8zL808QISALHJx/view?usp=sharing"],
   ],
   leadership: [
+    ["Solved 350+ problems on LeetCode", "LeetCode", "Strengthened data structures, algorithms, and problem-solving skills.", "https://leetcode.com/u/manjunath_veshala/"],
     ["Capture The Flag (CTF)", "DDC at CBIT", "Participated in a CTF competition conducted by DDC at CBIT, solving hands-on security challenges."],
     ["Technical Head", "neXiot Technical Club, CBIT", "Lead the club’s technical activities and events."],
     ["National Service Coordinator", "NSS", "Coordinated awareness campaigns, community service, and blood donation drives."],

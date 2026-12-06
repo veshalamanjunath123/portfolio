@@ -1,4 +1,4 @@
-import { Mail, Phone, FileDown } from "lucide-react";
+import { Mail, Phone, FileDown, Code2 } from "lucide-react";
 import { profile } from "../data/profile";
 import { WhatsAppIcon, TelegramIcon, LinkedInIcon, GitHubIcon } from "./Icons";
 const links = [
@@ -7,6 +7,7 @@ const links = [
   { label: "WHATSAPP", href: profile.whatsapp, Icon: WhatsAppIcon },
   { label: "TELEGRAM", href: profile.telegram, Icon: TelegramIcon },
   { label: "LINKEDIN", href: profile.linkedin, Icon: LinkedInIcon },
+  { label: "LEETCODE", href: profile.leetcode, Icon: Code2 },
   { label: "RESUME", href: profile.resume, Icon: FileDown, download: true },
   { label: "GITHUB", href: profile.github, Icon: GitHubIcon },
 ];

@@ -1,4 +1,4 @@
-import { Mail, Phone } from "lucide-react";
+import { Mail, Phone, Code2 } from "lucide-react";
 import { profile } from "../data/profile";
 import Logo from "./Logo";
 import { WhatsAppIcon, TelegramIcon, LinkedInIcon, GitHubIcon } from "./Icons";
@@ -18,6 +18,7 @@ export default function Footer() {
             <a href={profile.whatsapp} {...ext} aria-label="WhatsApp"><WhatsAppIcon size="45%" /></a>
             <a href={profile.telegram} {...ext} aria-label="Telegram"><TelegramIcon size="45%" /></a>
             <a href={profile.linkedin} {...ext} aria-label="LinkedIn"><LinkedInIcon size="45%" /></a>
+            <a href={profile.leetcode} {...ext} aria-label="LeetCode"><Code2 size="45%" /></a>
             <a href={profile.github} {...ext} aria-label="GitHub"><GitHubIcon size="45%" /></a>
           </div>
         </div>
@@ -26,7 +27,7 @@ export default function Footer() {
           <div className="f-col"><h3>Contact</h3>
             <a href={`mailto:${profile.email}`}>Email</a><a href={tel}>{profile.phone}</a>
             <a href={profile.whatsapp} {...ext}>WhatsApp</a><a href={profile.telegram} {...ext}>Telegram</a>
-            <a href={profile.linkedin} {...ext}>LinkedIn</a><a href={profile.github} {...ext}>GitHub</a></div>
+            <a href={profile.linkedin} {...ext}>LinkedIn</a><a href={profile.leetcode} {...ext}>LeetCode</a><a href={profile.github} {...ext}>GitHub</a></div>
         </div>
       </div>
       <div className="footer-bottom"><span>© {new Date().getFullYear()} {profile.name}</span><span>Built with Next.js, GSAP &amp; Lenis</span></div>

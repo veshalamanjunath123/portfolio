@@ -7,7 +7,7 @@ import LetsTalk from "./LetsTalk";
 import MenuButton from "./MenuButton";
 import ThemeButton from "./MusicButton";
 import { profile } from "../../data/profile";
-import { Mail, Phone } from "lucide-react";
+import { Mail, Phone, Code2 } from "lucide-react";
 import { WhatsAppIcon, TelegramIcon, LinkedInIcon, GitHubIcon } from "../Icons";
 import Logo from "../Logo";
 const ITEMS = [
@@ -61,7 +61,7 @@ export default function Navbar() {
           </nav>
           <div className="mt-auto pt-8 flex flex-col gap-3">
             <p className="text-fg-muted text-xs tracking-[0.2em] uppercase">Get in touch</p>
-            {[[`mailto:${profile.email}`, "EMAIL", Mail, true], [`tel:${profile.phone.replace(/\s/g, "")}`, "CALL", Phone, false], [profile.whatsapp, "WHATSAPP", WhatsAppIcon, false], [profile.telegram, "TELEGRAM", TelegramIcon, false], [profile.linkedin, "LINKEDIN", LinkedInIcon, false], [profile.github, "GITHUB", GitHubIcon, false]].map(([href, label, Icon, primary]) => (
+            {[[`mailto:${profile.email}`, "EMAIL", Mail, true], [`tel:${profile.phone.replace(/\s/g, "")}`, "CALL", Phone, false], [profile.whatsapp, "WHATSAPP", WhatsAppIcon, false], [profile.telegram, "TELEGRAM", TelegramIcon, false], [profile.linkedin, "LINKEDIN", LinkedInIcon, false], [profile.leetcode, "LEETCODE", Code2, false], [profile.github, "GITHUB", GitHubIcon, false]].map(([href, label, Icon, primary]) => (
               <a key={label} href={href} target={href.startsWith("http") ? "_blank" : undefined} rel="noreferrer" onClick={closeMobile} className={`${pill} ${primary ? "bg-fg text-bg" : "border-2 border-fg text-fg"}`}>
                 <span className="flex items-center gap-3"><Icon size={18} />{label}</span><span>↗</span>
               </a>))}

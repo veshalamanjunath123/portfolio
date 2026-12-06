@@ -80,14 +80,19 @@ export default function About() {
       {profile.leadership && (
         <>
           <div className="about-inline-services__head" style={{ marginTop: "4vw" }}>
-            <span className="about-inline-services__label">Leadership &amp; Extra-Curricular</span>
+            <span className="about-inline-services__label">Achievements, Leadership &amp; Extra-Curricular</span>
           </div>
           <div className="about-inline-services__grid">
-            {profile.leadership.map(([role, org, d]) => (
+            {profile.leadership.map(([role, org, d, url]) => (
               <div key={role} className="about-inline-services__item">
                 <h4>{role}</h4>
                 <p style={{ opacity: 0.6 }}>{org}</p>
                 <p>{d}</p>
+                {url && (
+                  <a href={url} target="_blank" rel="noreferrer" className="about-cert-link">
+                    View Profile ↗
+                  </a>
+                )}
               </div>
             ))}
           </div>
