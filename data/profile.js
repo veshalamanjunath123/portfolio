@@ -44,6 +44,9 @@ export const profile = {
     ["Chaitanya Spandana (CS Club)", "CBIT", "Participated in community service initiatives supporting underprivileged communities."],
   ],
   projects: [
+    { name: "civicfix", role: "Java 17 · Spring Boot · Spring Security · MySQL · React · JUnit 5", kind: "Web App", href: "https://frontend-zeta-smoky-90.vercel.app/login",
+      links: [{ icon: "🌐", label: "Live Demo", href: "https://frontend-zeta-smoky-90.vercel.app/login" }, { icon: "⌥", label: "GitHub", href: "https://github.com/veshalamanjunath123/CivicFix" }],
+      note: "Full-stack civic issue management platform where citizens report infrastructure problems with photo evidence, staff resolve them across 4 priority-based SLA levels, and admins oversee departments. 3 role-based dashboards (Citizen, Staff, Admin), 30+ REST APIs, session-based Spring Security auth, and 79/79 passing backend tests with JUnit 5, Mockito and MockMvc." },
     { name: "plant sphere", role: "Spring Boot · React · PostgreSQL · Docker", kind: "E-Commerce", href: "https://plantsphere.vercel.app/",
       links: [{ icon: "🌐", label: "Live Demo", href: "https://plantsphere.vercel.app/" }, { icon: "⌥", label: "GitHub", href: "https://github.com/veshalamanjunath123/PLANT-SPHERE" }],
       note: "Full-stack plant store with catalog, cart, wishlist and reviews. React (Vite) on Vercel, Dockerised Spring Boot API on Render." },

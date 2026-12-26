@@ -34,3 +34,6 @@ next-env.d.ts
 
 .vercel
 .env*
+
+# build output
+/dist/
